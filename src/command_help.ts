@@ -1,9 +1,9 @@
-import type { CLICommand } from "./command.js";
+import { State } from "./state.js";
 
 export function commandHelp(
-    commands: Record<string, CLICommand>
+    state:State
 ) {
-    for (const command of Object.values(commands)) {
+    for (const command of Object.values(state.commands)) {
         console.log(`${command.name}: ${command.description}`);
     }
 }

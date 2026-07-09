@@ -2,6 +2,7 @@ import { commandExplore } from "./ command_explore.js";
 import { commandCatch } from "./command_catch.js";
 import { commandExit } from "./command_exit.js";
 import { commandHelp } from "./command_help.js";
+import { commandInspect } from "./command_inspect.js";
 import { commandMap } from "./command_map.js";
 import { commandMapBack } from "./command_mapb.js";
 import { CLICommand } from "./state.js";
@@ -38,6 +39,13 @@ catch:{
     name: "catch",
     description: "Catch a Pokemon",
     callback: commandCatch
+},
+inspect:
+  {
+    name: "inspect",
+    description: "Inspect a Pokemon",
+    callback: commandInspect
 }
+
   };
 }

@@ -24,6 +24,7 @@ export function initState(): State {
     nextLocationsURL: undefined,
     previousLocationsURL: undefined,
     isRunning: true,
+    pokedex: {}
   };
 }
 
@@ -35,10 +36,11 @@ export function startREPL() {
   state.rl.on("line", async (input) => {
     const clean = cleanInput(input);
     const commandName = clean[0];
+    const args = clean.slice(1);
     const command = state.commands[commandName];
-
+    
     if (command) {
-      await command.callback(state);
+      await command.callback(state,...args);
     } else {
       console.log("Unknown command");
     }

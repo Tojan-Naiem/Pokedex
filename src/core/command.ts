@@ -5,6 +5,7 @@ import { commandHelp } from "../commands/command_help.js";
 import { commandInspect } from "../commands/command_inspect.js";
 import { commandMap } from "../commands/command_map.js";
 import { commandMapBack } from "../commands/command_mapb.js";
+import { commandPokedex } from "../commands/command_pokedex.js";
 import { CLICommand } from "./state.js";
 
 
@@ -45,6 +46,11 @@ inspect:
     name: "inspect",
     description: "Inspect a Pokemon",
     callback: commandInspect
+},
+pokedex:{
+    name: "pokedex",
+    description: "Show caught Pokemon",
+    callback: commandPokedex
 }
 
   };

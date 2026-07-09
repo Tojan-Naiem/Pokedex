@@ -1,14 +1,9 @@
-import { State } from "./state.js";
+import { State } from "../core/state.js";
 
-export async function commandMapBack(state: State): Promise<void> {
-
-    if (!state.previousLocationsURL) {
-        console.log("you're on the first page");
-        return;
-    }
+export async function commandMap(state: State) {
 
     const locations = await state.pokeapi.fetchLocations(
-        state.previousLocationsURL
+        state.nextLocationsURL
     );
 
     state.nextLocationsURL = locations.next ?? undefined;

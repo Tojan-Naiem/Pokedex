@@ -1,4 +1,5 @@
 import { Cache } from "./pokecache.js";
+import { Pokemon, ShallowLocations,Location } from "../types/pokeapi.types.js";
 
 export class PokeAPI {
   private static readonly baseURL = "https://pokeapi.co/api/v2";
@@ -69,42 +70,3 @@ async fetchPokemon(name: string): Promise<Pokemon> {
   return data;
 }
 }
-
-export type ShallowLocations = {
-  count: number;
-  next: string | null;
-  previous: string | null;
-
-  results: {
-    name: string;
-    url: string;
-  }[];
-};
-
-export type Location = {
-    name: string;
-  pokemon_encounters: {
-    pokemon: {
-      name: string;
-    };
-  }[];
-};
-export type Pokemon = {
-  name: string;
-  height: number;
-  weight: number;
-  base_experience: number;
-
-  stats: {
-    base_stat: number;
-    stat: {
-      name: string;
-    };
-  }[];
-
-  types: {
-    type: {
-      name: string;
-    };
-  }[];
-};

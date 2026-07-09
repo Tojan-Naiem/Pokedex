@@ -1,10 +1,10 @@
-import { commandExplore } from "./ command_explore.js";
-import { commandCatch } from "./command_catch.js";
-import { commandExit } from "./command_exit.js";
-import { commandHelp } from "./command_help.js";
-import { commandInspect } from "./command_inspect.js";
-import { commandMap } from "./command_map.js";
-import { commandMapBack } from "./command_mapb.js";
+import { commandExplore } from "../commands/ command_explore.js";
+import { commandCatch } from "../commands/command_catch.js";
+import { commandExit } from "../commands/command_exit.js";
+import { commandHelp } from "../commands/command_help.js";
+import { commandInspect } from "../commands/command_inspect.js";
+import { commandMap } from "../commands/command_map.js";
+import { commandMapBack } from "../commands/command_mapb.js";
 import { CLICommand } from "./state.js";
 
 

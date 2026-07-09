@@ -1,5 +1,5 @@
 import { describe, expect, test } from "vitest";
-import { Cache } from "./pokecache.js";
+import { Cache } from "../services/pokecache.js";
 
 
 describe("Cache", () => {

@@ -1,4 +1,4 @@
-import cleanInput from "./repl.js";
+import cleanInput from "../core/repl.js";
 import { describe, expect, test } from "vitest";
 
 describe.each([

@@ -1,8 +1,8 @@
 import readline from "node:readline";
-import { commandExit } from "./command_exit.js";
+import { commandExit } from "../commands/command_exit.js";
 import { getCommands } from "./command.js";
 import { State } from "./state.js";
-import { PokeAPI } from "./pokeapi.js";
+import { PokeAPI } from "../services/pokeapi.js";
 
 export default function cleanInput(input: string): string[] {
   let arrS: string[] = input.trim().toLowerCase().split(/\s+/);

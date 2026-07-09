@@ -1,4 +1,4 @@
-import { State } from "./state.js";
+import { State } from "../core/state.js";
 
 export async function commandInspect(
     state: State,
